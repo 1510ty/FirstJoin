@@ -1,0 +1,8 @@
+name: FirstJoin
+version: "${version}"
+main: com.mc1510ty.FirstJoin.paperfolia.v26_1_2.Main
+description: 初参加時にメッセージを出す
+author: 1510ty
+website: https://github.com/1510ty/FirstJoin/
+api-version: 26.1.2
+folia-supported: true

@@ -1,0 +1,2 @@
+join-message: "<aqua>[FirstJoin]</aqua> <green><player></green> <white>joined the server for the first time!</white>"
+#join-message: "<aqua>[FirstJoin]</aqua> <green><player></green><white> さんはワールド初参加です</white>"
